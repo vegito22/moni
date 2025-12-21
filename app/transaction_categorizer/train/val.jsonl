@@ -1,0 +1,91 @@
+{"input": "UBER *TRIP 8005928996 CA null XXXXXXXXXXXX3606", "output": "Travel"}
+{"input": "AMAZON.COM*BI7AB08Z0 AMZN.COM/BILLWA183RGRTHCJK", "output": "Other"}
+{"input": "PAYMYPARK", "output": "Utilities"}
+{"input": "AMAZON MKTPL*NR9GK3Z81 AMZN.COM/BILLWA55GCCN4CLWH", "output": "Shopping"}
+{"input": "STARBUCKS STORE 07957 STOCKTON CA", "output": "Groceries"}
+{"input": "TINYTHINKERS 2172011CASTRO VALLEY       CA", "output": "Shopping"}
+{"input": "DD *DOORDASH EVERESTCU", "output": "Restaurants"}
+{"input": "AMAZON MKTPL*V255R8W23 AMZN.COM/BILLWA2VCYI40GSAR", "output": "Shopping"}
+{"input": "KOHO FOOD SERVICES", "output": "Groceries"}
+{"input": "AMAZON MKTPLACE PMTS AMZN.COM/BILLWA11AQK6PTYZY", "output": "Groceries"}
+{"input": "AMAZON MKTPL*NJ6Q16RU2 AMZN.COM/BILLWA232Z5JJQ6LE", "output": "Shopping"}
+{"input": "AMAZON MKTPLACE PMTS AMZN.COM/BILLWACNHTF1GMS40", "output": "Groceries"}
+{"input": "AMAZON MKTPLACE PMTS AMZN.COM/BILLWA46UFS1D7C2L", "output": "Other"}
+{"input": "VAIL RESORTS", "output": "Travel"}
+{"input": "SHAN RESTAURANT", "output": "Restaurants"}
+{"input": "SWISS Intl Air LinesNEW DELHI           IN", "output": "Travel"}
+{"input": "GONG CHA SANTA CLARA 120-26608399 CA", "output": "Groceries"}
+{"input": "AMAZON MKTPLACE PMTS AMZN.COM/BILLWA7EQ218Y4RV5", "output": "Other"}
+{"input": "AMAZON MKTPLACE PMTS AMZN.COM/BILLWA34SRES9CPUX", "output": "Groceries"}
+{"input": "TST*BURMA TASTE Sunnyvale CA", "output": "Restaurants"}
+{"input": "MEOW WOLF           SANTA FE            NM", "output": "Shopping"}
+{"input": "AMAZON MKTPL*Z74XV2792 AMZN.COM/BILLWA1P7UJP7J1JM", "output": "Shopping"}
+{"input": "SQ *FONSECAS? MEXICAN FOOFremont CA", "output": "Utilities"}
+{"input": "WINDCAVE*AIRPORT PARFRANKTON            NZ", "output": "Travel"}
+{"input": "IMG INSURANCE       866-347-6673        IN", "output": "Fees"}
+{"input": "AMAZON.COM AMZN.COM/BILLWA6GVWQ7L3IRI", "output": "Groceries"}
+{"input": "CLIPPER SYSTEMS MOBILE #1", "output": "Utilities"}
+{"input": "TAJ CAMPTON PLACE", "output": "Travel"}
+{"input": "CITY OF NORTHHAMPTON P NORTHAMPTON MA", "output": "Travel"}
+{"input": "PHILLIPS 66 - CF UNITED ADENVER CO", "output": "Groceries"}
+{"input": "SHELL OIL 57445290406", "output": "Utilities"}
+{"input": "DD *DOORDASH MERITVEGE", "output": "Restaurants"}
+{"input": "SQ *CATERPILLAR HUT", "output": "Groceries"}
+{"input": "UBER", "output": "Travel"}
+{"input": "BURLINGTON STORES 224 MILPITAS CA", "output": "Groceries"}
+{"input": "RENEWAL MEMBERSHIP FEE", "output": "Utilities"}
+{"input": "UBER TRIP           HTTPS://HELP.UBER.CO", "output": "Travel"}
+{"input": "AMAZON MKTPL*BT1462K91 AMZN.COM/BILLWA1541BZF7NW5", "output": "Groceries"}
+{"input": "Skyline Cableway", "output": "Travel"}
+{"input": "CAPILANO SUS BR RETAIL", "output": "Travel"}
+{"input": "AMAZON MKTPL*CR1PA6K23 AMZN.COM/BILLWA1YVGIN1SBCL", "output": "Shopping"}
+{"input": "SQ *WOODEN PUZZLE NAME", "output": "Shopping"}
+{"input": "COSTCO GAS #0760 GILROY CA", "output": "Utilities"}
+{"input": "TESLA SUPERCHARGER US 877-7983752 CA", "output": "Travel"}
+{"input": "AMAZON MKTPL*B89O12SX1 AMZN.COM/BILLWA6CHSMQM1ZH8", "output": "Shopping"}
+{"input": "AMAZON MKTPL*YB5065ND3 AMZN.COM/BILLWATUP0RJLE38B", "output": "Shopping"}
+{"input": "SQ *MY'S KITCHEN CATERINGFremont CA", "output": "Restaurants"}
+{"input": "TST*ANJAPAR MILPITAS Milpitas CA", "output": "Groceries"}
+{"input": "MC TrvlRwd(800)9990363", "output": "Travel"}
+{"input": "Subway 60712 Sunnyvale CA", "output": "Restaurants"}
+{"input": "DD *DOORDASH THEBURGER", "output": "Restaurants"}
+{"input": "iFLY Indoor Skydiving", "output": "Travel"}
+{"input": "COFF.EE* OFFICIALMASSAN FRANCISCO       CA", "output": "Restaurants"}
+{"input": "TST*THE BENCH", "output": "Restaurants"}
+{"input": "IMAGINARIUM SAN JOSE CA", "output": "Restaurants"}
+{"input": "FLAIR DIREC 87TX2N EDMONTON INTEAB", "output": "Shopping"}
+{"input": "PANWAARI PAAN SHOP FREMONT CA", "output": "Groceries"}
+{"input": "TANDOORI PIZZA DUBLIN DUBLIN CA", "output": "Restaurants"}
+{"input": "DD *DOORDASH CURRYPIZZ", "output": "Restaurants"}
+{"input": "CLUELY              SUWANEE             GA", "output": "Travel"}
+{"input": "KLM                 WASHINGTON", "output": "Travel"}
+{"input": "FERN GROVE GIFTS  DE", "output": "Shopping"}
+{"input": "TESLA_US_COMMERCE   PALO ALTO", "output": "Travel"}
+{"input": "GITHUB, INC. SAN FRANCISCO CA null XXXXXXXXXXXX4782", "output": "Other"}
+{"input": "IMAGINARIUM", "output": "Other"}
+{"input": "Supercuts", "output": "Restaurants"}
+{"input": "WALMART.COM 80092562BENTONVILLE         AR", "output": "Shopping"}
+{"input": "NEW INDIA BAZAR", "output": "Groceries"}
+{"input": "PURE NZ GIFTS", "output": "Shopping"}
+{"input": "AMAZON MKTPL*B00XW7RD0 AMZN.COM/BILLWA4DO8O3JZ8QN", "output": "Shopping"}
+{"input": "TST*PARADISE BIRYANI - M Milpitas CA", "output": "Groceries"}
+{"input": "AMAZON MKTPL*W151D10F3 AMZN.COM/BILLWA2TTR49NZ4BO", "output": "Shopping"}
+{"input": "AMAZON MKTPLACE PMTS AMZN.COM/BILLWA4NQ4W6ZSDFY", "output": "Groceries"}
+{"input": "INFI KIOSK POS 131-23136915 IL", "output": "Groceries"}
+{"input": "TESLA CAFE FREMONT CA", "output": "Restaurants"}
+{"input": "COSTCO WHSE #1004", "output": "Shopping"}
+{"input": "AMAZON MKTPLACE PMTS AMZN.COM/BILLWA1LN446XDN76", "output": "Groceries"}
+{"input": "AMAZON MKTPL*NV4CW1UL2 AMZN.COM/BILLWA68DBA8H5ZIQ", "output": "Shopping"}
+{"input": "AMAZON.COM*WK8EE0QO3 AMZN.COM/BILLWA7AJPMWF8UO7", "output": "Other"}
+{"input": "The Glacier Shop", "output": "Shopping"}
+{"input": "AMAZON MKTPLACE PMTS AMZN.COM/BILLWA2AYT698RF4O", "output": "Other"}
+{"input": "NEW INDIA BAZAR MILPITAS CA", "output": "Shopping"}
+{"input": "BT*BART PARKING     OAKLANND            CA", "output": "Travel"}
+{"input": "ACE PARKING 4826", "output": "Utilities"}
+{"input": "AMAZON MKTPLACE PMTS AMZN.COM/BILLWA8RIDDIA8S0B", "output": "Groceries"}
+{"input": "THE HALAL GUYS SANTA CLARA CA", "output": "Restaurants"}
+{"input": "ROTTENROBBIE CARWASQPS SANTA CLARA CA", "output": "Restaurants"}
+{"input": "Store Carson City NV", "output": "Groceries"}
+{"input": "AMAZON MKTPL*P82DF3L43 AMZN.COM/BILLWA26B7XT2SQ8N", "output": "Other"}
+{"input": "AMAZON.COM AMZN.COM/BILLWA4W7CTHQNVUK", "output": "Groceries"}
+{"input": "AMAZON MKTPL*NL5LE57P1 AMZN.COM/BILLWA4AZR8XARPBK", "output": "Groceries"}

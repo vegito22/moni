@@ -1,0 +1,49 @@
+# Include essential files
+include LICENSE
+include README.md
+include pyproject.toml
+include alembic.ini
+
+# Include app package
+recursive-include app *.py
+recursive-include app *.html
+recursive-include app *.css
+recursive-include app *.js
+recursive-include app *.json
+recursive-include app *.toml
+recursive-include app *.md
+
+# Include migrations
+recursive-include migrations *.py
+recursive-include migrations *.mako
+include migrations/README
+include migrations/script.py.mako
+
+# Include static files
+recursive-include app/static *.html
+recursive-include app/static *.css
+recursive-include app/static *.js
+recursive-include app/static *.ico
+recursive-include app/static *.svg
+recursive-include app/static *.png
+recursive-include app/static *.jpg
+
+# Exclude development and build artifacts
+global-exclude __pycache__
+global-exclude *.py[cod]
+global-exclude *.so
+global-exclude .DS_Store
+global-exclude *.db
+global-exclude *.db-*
+global-exclude .git*
+global-exclude .env*
+global-exclude *.log
+
+# Exclude node_modules if present
+prune app/static/node_modules
+prune node_modules
+prune .venv
+prune .git
+prune .ruff_cache
+prune .mypy_cache
+prune .pytest_cache

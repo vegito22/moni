@@ -1,0 +1,37 @@
+# Moni Configuration File
+# This file contains settings for local development environment
+# Only values that override defaults need to be included
+
+# Application Settings
+[app]
+name = "Moni"
+version = "0.1.0"
+debug = true
+
+# Server Settings (used by CLI)
+[server]
+host = "127.0.0.1"
+port = 8000
+
+# Database Configuration
+[database]
+# SQLite database URL for local development
+url = "sqlite:///./moni.db"
+
+# Logging Configuration
+[logging]
+level = "DEBUG"
+dir = "./logs"
+
+# API Documentation Configuration
+[api]
+openapi_url = "/openapi.json"
+docs_url = "/docs"
+redoc_url = "/redoc"
+
+# CORS Settings
+[cors]
+allow_origins = ["http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:8000", "http://127.0.0.1:8000"]
+allow_credentials = true
+allow_methods = ["*"]
+allow_headers = ["*"]

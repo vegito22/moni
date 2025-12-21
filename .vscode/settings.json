@@ -1,0 +1,5 @@
+{
+  "python.analysis.autoFormatStrings": true,
+  "editor.formatOnSave": true,
+  "ruff.format.backend": "uv"
+}
